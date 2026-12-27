@@ -1,4 +1,4 @@
-# 用一个独立 Python 任务试跑 Skill
+# 工作流试跑：Python 任务筛选工具
 
 本例来自 CueLearn [PR #7](https://github.com/Khk-NL/CueLearn/pull/7) 之后的一次独立试跑。主助手只提供 Skill、两行起始代码和筛选需求，另一个助手在隔离目录完成实现、测试和 PR 草稿，主助手再复跑用例。这里只验证两名助手之间的交接，人工验收和 GitHub 合并由项目负责人另行决定。
 

@@ -7,7 +7,7 @@
 | 课程任务 | 交付物与核查入口 |
 | --- | --- |
 | 工作流设计 20% | [五阶段流程图](docs/workflow.svg) · [Skill](.agents/skills/ai-engineering-workflow/SKILL.md) · [多 Agent 调度](.agents/skills/ai-engineering-workflow/references/collaboration.md) |
-| 工具链 30% | [全局规范](AGENTS.md) · [协作契约](prompt_contract.md) · [一键验证](verify.py) · [GitHub Actions](https://github.com/Khk-NL/AI-Engineering-Workflow/actions) |
+| 工具链 30% | [全局规范](AGENTS.md) · [协作契约](prompt_contract.md) · [一键验证](verify.py) · [CI 配置](.github/workflows/checks.yml) · [GitHub Actions](https://github.com/Khk-NL/AI-Engineering-Workflow/actions) |
 | 微型项目 30% | [Issue #1](https://github.com/Khk-NL/AI-Engineering-Workflow/issues/1) · [命令行源码](examples/task-filter/tasks.py) · [测试](examples/task-filter/test_cli.py) · [PR #2 与 AI 参与说明](https://github.com/Khk-NL/AI-Engineering-Workflow/pull/2) · [提交历史](https://github.com/Khk-NL/AI-Engineering-Workflow/commits/main/) |
 | 反思与总结 20% | [个人反思](docs/Reflection.md) · [答辩 PPT](docs/presentation.pptx) · [CueLearn 实践案例](examples/cuelearn/README.md) |
 
@@ -24,7 +24,7 @@
 3. 单助手依次实现、复查。多助手模式下，主助手固定基线、契约和可写目录，独立助手验证边界。两者出现分歧时，先重跑最小反例，再由我决定规则。
 4. 用 Python unittest 执行断言，用检查器核对编号、证据和复核人。按 Conventional Commits 提交，在 [PR 模板](.github/pull_request_template.md)中记录检查结果和 AI 参与范围。合并前核对实际 CI 状态。
 
-## 在其他项目使用
+## 跨项目迁移与调用
 
 将整个 [.agents/skills/ai-engineering-workflow](.agents/skills/ai-engineering-workflow) 目录复制到目标项目的 `.agents/skills/` 下。在目标项目中打开新的 Codex 会话，给出该项目的需求与验证命令。这里的示范指令适用于本仓库。
 
@@ -34,7 +34,7 @@ $ai-engineering-workflow 请只读复核 examples/task-filter 下的契约。
 汇总各编号的实际结果、证据和待人工确认项，保留当前文件。
 ```
 
-## 现场复跑
+## 现场演示：命令行筛选与证据核对
 
 在仓库根目录运行以下命令。
 
