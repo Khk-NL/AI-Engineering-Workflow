@@ -10,15 +10,19 @@ byId('goal').textContent = contract.goal
 byId('version').textContent = contract.scope + '  /  版本 ' + revision.slice(0, 12)
 byId('files').textContent = contract.files.join(' · ')
 const entries = []
+for (const story of contract.stories || []) {
+  add(byId('goal'), 'span', story.id + ' 作为' + story.role + '，我想' + story.goal + '，以便' + story.benefit + '。')
+}
 for (const item of contract.cases) {
+  const label = item.story ? item.story + ' / ' + item.id : item.id
   const row = results.find(r => r.id.trim() === item.id.trim())
   if (item.mode === 'auto') {
-    add(byId('auto'), 'strong', item.id + ' · ' + row.status)
+    add(byId('auto'), 'strong', label + ' · ' + row.status)
     add(byId('auto'), 'p', row.evidence || item.then)
     continue
   }
   const box = add(byId('cases'), 'fieldset', '')
-  add(box, 'strong', item.id + ' · ' + item.given)
+  add(box, 'strong', label + ' · ' + item.given)
   add(box, 'p', item.when)
   add(box, 'p', '预期结果　' + item.then)
   if (row.status !== 'pending') {

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="790" viewBox="0 0 1200 790" role="img" aria-labelledby="title desc">
   <title id="title">可复用的 AI 软件工程工作流</title>
-  <desc id="desc">按需求契约、交互原型、开发测试、分支协作、质量验收五步推进。AI 提供草稿、实现和验证材料，负责人决定边界并审核结果。测试失败返回开发，体验偏离目标返回需求。通过后合并并复查主干。</desc>
+  <desc id="desc">按需求契约、交互原型、开发测试、分支协作、验收与发布五步推进。AI 提供草稿、实现和验证材料，负责人决定边界并审核结果。测试失败返回开发，体验偏离目标返回需求。通过后合并并复查主干。</desc>
   <defs>
     <style>
       text { font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", "WenQuanYi Micro Hei", sans-serif; }
@@ -37,19 +37,19 @@
     <g id="stage-1">
       <rect x="92" y="176" width="45" height="44" fill="#e7ddff" rx="5"/>
       <text x="114.5" y="205" class="number" text-anchor="middle" fill="#191b1d">01</text>
-      <text x="157" y="192" class="stage">需求与契约</text>
+      <text x="157" y="192" class="stage">需求工程</text>
       <text x="158" y="220" class="tool">contract.json</text>
-      <text x="376" y="189" class="copy">查阅项目记忆，提取真实样例</text>
-      <text x="376" y="219" class="copy">为正常与边界场景分别编号</text>
-      <text x="786" y="189" class="copy">确定修改范围和验收人</text>
-      <text x="786" y="219" class="copy">选定真实样例与反例</text>
+      <text x="376" y="189" class="copy">整理用户故事与验收标准</text>
+      <text x="376" y="219" class="copy">关联功能需求与质量约束</text>
+      <text x="786" y="189" class="copy">确认用户价值与优先级</text>
+      <text x="786" y="219" class="copy">评审范围，确定需求基线</text>
       <path d="M114.5 226v38" stroke="#6a6d6e" stroke-width="2" marker-end="url(#down)"/>
       <path d="M150 247H1166" stroke="#dadcda"/>
     </g>
     <g id="stage-2">
       <rect x="92" y="276" width="45" height="44" fill="#d8edff" rx="5"/>
       <text x="114.5" y="305" class="number" text-anchor="middle" fill="#28325b">02</text>
-      <text x="157" y="292" class="stage">原型与调度</text>
+      <text x="157" y="292" class="stage">系统设计</text>
       <text x="158" y="320" class="tool">SKILL.md</text>
       <text x="376" y="289" class="copy">画出操作路径与状态变化</text>
       <text x="376" y="319" class="copy">列出模块依赖和可写文件</text>
@@ -61,7 +61,7 @@
     <g id="stage-3">
       <rect x="92" y="376" width="45" height="44" fill="#d8edff" rx="5"/>
       <text x="114.5" y="405" class="number" text-anchor="middle" fill="#28325b">03</text>
-      <text x="157" y="392" class="stage">实现与单测</text>
+      <text x="157" y="392" class="stage">实现与测试</text>
       <text x="158" y="420" class="tool">VS Code + Git</text>
       <text x="376" y="389" class="copy">实现助手提交小范围改动</text>
       <text x="376" y="419" class="copy">验证助手按编号独立复测</text>
@@ -73,10 +73,10 @@
     <g id="stage-4">
       <rect x="92" y="476" width="45" height="44" fill="#d8edff" rx="5"/>
       <text x="114.5" y="505" class="number" text-anchor="middle" fill="#28325b">04</text>
-      <text x="157" y="492" class="stage">版本协作</text>
+      <text x="157" y="492" class="stage">配置与评审</text>
       <text x="158" y="520" class="tool">GitHub PR</text>
-      <text x="376" y="489" class="copy">整理提交记录与 PR 草稿</text>
-      <text x="376" y="519" class="copy">逐条填写结果和证据位置</text>
+      <text x="376" y="489" class="copy">建立需求追踪矩阵</text>
+      <text x="376" y="519" class="copy">分析变更影响与回归范围</text>
       <text x="786" y="489" class="copy">核对改动范围及 AI 参与说明</text>
       <text x="786" y="519" class="copy">确定目标分支和审查人</text>
       <path d="M114.5 526v38" stroke="#6a6d6e" stroke-width="2" marker-end="url(#down)"/>
@@ -85,12 +85,12 @@
     <g id="stage-5">
       <rect x="92" y="576" width="45" height="44" fill="#e7ddff" rx="5"/>
       <text x="114.5" y="605" class="number" text-anchor="middle" fill="#191b1d">05</text>
-      <text x="157" y="592" class="stage">质量验收</text>
+      <text x="157" y="592" class="stage">验收与发布</text>
       <text x="158" y="620" class="tool">check.py + CI</text>
       <text x="376" y="589" class="copy">核对场景、证据和文件版本</text>
       <text x="376" y="619" class="copy">版本变化时提示重新审查</text>
-      <text x="786" y="589" class="copy">核对真实行为和证据</text>
-      <text x="786" y="619" class="copy">填写通过或退回的理由</text>
+      <text x="786" y="589" class="copy">核对用户验收结果与风险</text>
+      <text x="786" y="619" class="copy">决定发布或退回，确认回退方案</text>
     </g>
   <rect x="1" y="649" width="1198" height="66" fill="#fff5e7"/>
   <text x="92" y="691" class="return" fill="#794510">体验偏离目标 → 回到 01，改写验收场景</text>

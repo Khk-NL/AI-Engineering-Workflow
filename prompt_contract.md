@@ -16,6 +16,15 @@
 
 H1 用于[人工演示](docs/toolkit.md)。H2、H3 是检查器的回归条件。
 
+## 需求追踪矩阵
+
+| 用户故事 | 验收标准 | 实现入口 | 测试与证据 |
+| --- | --- | --- | --- |
+| US-01 作为任务负责人，我想按原顺序看到启用的任务，以便按既定顺序安排工作。 | A1、A2、A3、H1 | tasks.py 中的 visible 与 main | [函数测试](examples/task-filter/test_tasks.py)、[人工审查](examples/task-filter/pending.json) |
+| US-02 作为自动化脚本维护者，我想识别无效输入，以便及时停止后续处理并修正数据。 | A4 | tasks.py 中的输入校验和错误输出 | [命令行测试](examples/task-filter/test_cli.py)、[自动记录](examples/task-filter/results.json) |
+
+H1 属于人工验收版本。V1、V2、H2、H3 验证工作流工具自身。需求变更时，先用故事编号查找受影响场景，再选取回归测试。
+
 ## 交互原型
 
 输入示例为 [{"name":"丙","active":true},{"name":"乙","active":false},{"name":"甲"}]。终端预期输出 [{"name":"丙","active":true},{"name":"甲"}]。

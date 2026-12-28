@@ -52,6 +52,20 @@ def check(contract, results, base):
         raise ValueError("expected a contract object")
     require_text(contract, "goal", "scope", "owner")
     cases = index(contract.get("cases"))
+    if "stories" in contract or any("story" in case for case in cases.values()):
+        stories = index(contract.get("stories"))
+        for story in stories.values():
+            require_text(story, "role", "goal", "benefit")
+        covered = set()
+        for key, case in cases.items():
+            require_text(case, "story")
+            ref = case["story"].strip()
+            if ref not in stories:
+                raise ValueError(f"{key}: unknown story {ref}")
+            covered.add(ref)
+        missing = stories.keys() - covered
+        if missing:
+            raise ValueError(f"stories without acceptance cases: {sorted(missing)}")
     records = index(results)
     diff = cases.keys() ^ records.keys()
     if diff:

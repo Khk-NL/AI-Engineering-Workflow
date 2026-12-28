@@ -2,47 +2,66 @@
   "goal": "缺省 active 的任务可见，显式 False 的任务隐藏，保留顺序",
   "scope": "任务筛选函数与命令行",
   "owner": "提出需求的用户",
+  "files": [
+    "tasks.py",
+    "input.json",
+    "test_cli.py",
+    "test_tasks.py"
+  ],
+  "stories": [
+    {
+      "id": "US-01",
+      "role": "任务负责人",
+      "goal": "按原顺序看到启用的任务",
+      "benefit": "按既定顺序安排工作"
+    },
+    {
+      "id": "US-02",
+      "role": "自动化脚本维护者",
+      "goal": "识别无效输入",
+      "benefit": "及时停止后续处理并修正数据"
+    }
+  ],
   "cases": [
     {
       "id": "A1",
       "given": "任务甲缺少 active",
       "when": "调用 visible",
       "then": "返回任务甲",
-      "mode": "auto"
+      "mode": "auto",
+      "story": "US-01"
     },
     {
       "id": "A2",
       "given": "任务甲的 active 为 False",
       "when": "调用 visible",
       "then": "返回空列表",
-      "mode": "auto"
+      "mode": "auto",
+      "story": "US-01"
     },
     {
       "id": "A3",
       "given": "依次输入启用的丙、禁用的乙、缺省的甲",
       "when": "调用 visible",
       "then": "依次返回丙、甲",
-      "mode": "auto"
+      "mode": "auto",
+      "story": "US-01"
     },
     {
       "id": "A4",
       "given": "无效 JSON、对象顶层或 active 类型错误",
       "when": "执行 CLI",
       "then": "退出 2 并输出错误",
-      "mode": "auto"
+      "mode": "auto",
+      "story": "US-02"
     },
     {
       "id": "H1",
       "mode": "manual",
       "given": "在实际终端进入仓库目录",
       "when": "执行 python examples/task-filter/tasks.py examples/task-filter/input.json",
-      "then": "中文任务名清晰，依次可读出丙、甲，乙已隐藏。"
+      "then": "中文任务名清晰，依次可读出丙、甲，乙已隐藏。",
+      "story": "US-01"
     }
-  ],
-  "files": [
-    "tasks.py",
-    "input.json",
-    "test_cli.py",
-    "test_tasks.py"
   ]
 }

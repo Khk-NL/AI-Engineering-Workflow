@@ -2,23 +2,33 @@
   "goal": "导出筛选后的任务",
   "scope": "任务列表的 CSV 导出",
   "owner": "需求负责人",
+  "files": [
+    "review.md"
+  ],
+  "stories": [
+    {
+      "id": "US-01",
+      "role": "任务管理员",
+      "goal": "导出当前筛选结果",
+      "benefit": "直接分享本轮任务清单"
+    }
+  ],
   "cases": [
     {
       "id": "A1",
       "given": "列表只显示一项",
       "when": "导出 CSV",
       "then": "表头之后只有当前项",
-      "mode": "auto"
+      "mode": "auto",
+      "story": "US-01"
     },
     {
       "id": "A2",
       "given": "列表为空",
       "when": "打开导出菜单",
       "then": "页面显示空列表提示",
-      "mode": "manual"
+      "mode": "manual",
+      "story": "US-01"
     }
-  ],
-  "files": [
-    "review.md"
   ]
 }

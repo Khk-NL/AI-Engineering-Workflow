@@ -23,6 +23,16 @@ class ContractTest(unittest.TestCase):
         self.rows[1].update(role="human", reviewedAt="2026-12-25T10:00:00Z",
                             revision=revision(contract, self.rows, ROOT / "assets"))
 
+    def test_traceability(self):
+        contract = json.loads((ROOT / "assets/contract.json").read_text(encoding="utf8"))
+        contract["cases"][0]["story"] = "unknown"
+        with self.assertRaisesRegex(ValueError, "unknown story"):
+            check(contract, self.rows, ROOT / "assets")
+        contract["stories"].append(dict(contract["stories"][0], id="unknown"))
+        contract["cases"][1]["story"] = "unknown"
+        with self.assertRaisesRegex(ValueError, "without acceptance"):
+            check(contract, self.rows, ROOT / "assets")
+
     def test_changed_file(self):
         contract = json.loads((ROOT / "assets/contract.json").read_text(encoding="utf8"))
         with tempfile.TemporaryDirectory() as tmp:
