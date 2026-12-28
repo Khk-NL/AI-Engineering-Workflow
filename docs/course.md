@@ -7,7 +7,7 @@
 | 工作流设计 20% | [五阶段流程图](../docs/workflow.svg) · [Skill](../.agents/skills/ai-engineering-workflow/SKILL.md) · [多 Agent 调度](../.agents/skills/ai-engineering-workflow/references/collaboration.md) |
 | 工具链 30% | [全局规范](../AGENTS.md) · [协作契约](../prompt_contract.md) · [一键验证](../verify.py) · [CI 配置](../.github/workflows/checks.yml) · [GitHub Actions](https://github.com/Khk-NL/AI-Engineering-Workflow/actions) |
 | 微型项目 30% | [Issue #1](https://github.com/Khk-NL/AI-Engineering-Workflow/issues/1) · [命令行源码](../examples/task-filter/tasks.py) · [测试](../examples/task-filter/test_cli.py) · [PR #2 与 AI 参与说明](https://github.com/Khk-NL/AI-Engineering-Workflow/pull/2) · [提交历史](https://github.com/Khk-NL/AI-Engineering-Workflow/commits/main/) |
-| 反思与总结 20% | [个人反思](../docs/Reflection.md) · [答辩 PPT](../docs/presentation.pptx) · [CueLearn 实践案例](../examples/cuelearn/README.md) |
+| 反思与总结 20% | [个人反思](../docs/Reflection.md) · [答辩 PPT](presentation.pptx) · [逐页演讲稿](speech.md) · [CueLearn 实践案例](../examples/cuelearn/README.md) |
 
 [人工审查与退回演示](../docs/toolkit.md) · [工作流首页](../README.md)
 
