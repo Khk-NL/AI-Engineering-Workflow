@@ -1,0 +1,17 @@
+# 按需复制单节。已有同名服务时沿用原配置。
+[mcp_servers.voyager]
+command = "/replace/with/sessionflow/.venv/bin/python"
+args = ["-m", "voyager.mcp_server"]
+enabled_tools = ["voyager_search", "voyager_thread_show"]
+enabled = false
+
+[mcp_servers.github]
+url = "https://api.githubcopilot.com/mcp/"
+bearer_token_env_var = "GITHUB_TOKEN"
+http_headers = { "X-MCP-Readonly" = "true" }
+enabled = false
+
+[mcp_servers.playwright]
+command = "npx"
+args = ["-y", "@playwright/mcp@0.0.88", "--isolated", "--headless"]
+enabled = false

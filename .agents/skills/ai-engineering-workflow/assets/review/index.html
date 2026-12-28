@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>交付审查</title>
+<style>/*vendor/pico.min.css*/</style>
+<style>/*style.css*/</style>
+<main>
+<header><small id="version"></small><h1>交付审查</h1><p id="goal"></p></header>
+<div class="columns">
+<aside><h2>自动检查记录</h2><div id="auto"></div><h2>本轮文件</h2><p id="files"></p></aside>
+<form><h2>人工复核</h2><div id="cases"></div>
+<label>审查人<input id="person" required pattern=".*\S.*" placeholder="姓名或项目代号"></label>
+<button>导出审查记录</button>
+<small role="status">请在实际环境操作后填写。记录仅下载到本机。</small></form>
+</div></main>
+<script type="application/json" id="data">/*DATA*/</script>
+<script>/*app.js*/</script></html>

@@ -1,0 +1,13 @@
+html { --pico-font-size: 16px; --pico-primary-background:#5840ae; --pico-primary-border:#5840ae; background:#f4f6fc }
+main { margin:auto; width:min(1050px,94%); overflow-wrap:anywhere }
+header { padding:2rem; background:linear-gradient(110deg,#e8e2ff,#d8eeff); border-radius:20px 20px 0 0 }
+h1 { margin:.45rem 0; color:#27245b }
+h2 { font-size:1.2rem }
+small { color:#564a84 }
+.columns { display:grid; grid-template-columns: 36% 1fr; background:white; border-radius:0 0 20px 20px }
+aside, form { padding:clamp(1rem,3vw,2rem); min-width:0 }
+aside { background:#f9faff }
+aside p { font-size:.94rem }
+fieldset { border-top:1px solid #ddd7f4; padding-top:1rem }
+strong { color:#5539a4 }
+@media(max-width:700px){ .columns {display:flex; flex-direction:column-reverse} header {padding:1rem} }
