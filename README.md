@@ -11,6 +11,12 @@
 | 微型项目 30% | [Issue #1](https://github.com/Khk-NL/AI-Engineering-Workflow/issues/1) · [命令行源码](examples/task-filter/tasks.py) · [测试](examples/task-filter/test_cli.py) · [PR #2 与 AI 参与说明](https://github.com/Khk-NL/AI-Engineering-Workflow/pull/2) · [提交历史](https://github.com/Khk-NL/AI-Engineering-Workflow/commits/main/) |
 | 反思与总结 20% | [个人反思](docs/Reflection.md) · [答辩 PPT](docs/presentation.pptx) · [CueLearn 实践案例](examples/cuelearn/README.md) |
 
+## 课堂演示与后续修改
+
+[人工审查与退回演示](docs/toolkit.md) · [审查页预览](docs/review.png) · [复审 Skill](.agents/skills/review-handoff/SKILL.md) · [MCP 配置](mcp/config.example.toml) · [项目知识卡](knowledge/example.json) · [文档模板](templates/documents)
+
+先用 sessionFlow 找到上次交付，再核对当前版本。自动检查覆盖筛选规则，人工复核关注终端里的中文显示。修改契约、自动证据或清单中的文件后，旧结论会转为待复审。退回意见和回退方案随变更单保留。
+
 ## 工作流设计
 
 ![五阶段中 AI 的产出、工程师的决策，以及两条返回路径](docs/workflow.svg)
@@ -43,7 +49,7 @@ python examples/task-filter/tasks.py examples/task-filter/input.json
 python verify.py
 ```
 
-样例输入中丙已启用，乙已隐藏，甲使用默认值。预期依次输出丙和甲。第二条命令运行 7 项检查器测试和 6 项任务筛选测试，再核对 [A1 至 A4 的记录](examples/task-filter/results.json)。
+样例输入中丙已启用，乙已隐藏，甲使用默认值。预期依次输出丙和甲。第二条命令运行 11 项检查器测试和 6 项任务筛选测试，再核对 [A1 至 A4 的记录](examples/task-filter/results.json)。
 
 | 检查器返回码 | 含义 |
 | --- | --- |
@@ -51,7 +57,7 @@ python verify.py
 | 1 | 至少一项失败或待验收 |
 | 2 | 输入格式、场景编号或必填证据存在问题 |
 
-检查器读取声明，业务测试实际执行程序。人工验收另行记录。详见[试跑说明](examples/task-filter/README.md)。
+检查器读取声明，业务测试实际执行程序。人工审查示例从 H1 待验开始。详见[试跑说明](examples/task-filter/README.md)。
 
 ## 来源与许可
 

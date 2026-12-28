@@ -1,0 +1,7 @@
+{
+  "project": "task-filter",
+  "decision": "保留缺省 active 的任务，显式 false 才隐藏。字符串值属于无效输入。",
+  "source": "examples/task-filter/contract.json A1、A2、A4",
+  "checked": "基线 d8badfc",
+  "revisit": "输入格式或默认显示规则改变时，重跑任务筛选测试。"
+}
