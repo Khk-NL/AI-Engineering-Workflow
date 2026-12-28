@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 296" width="900" height="296" role="img">
+<title>检查器核对审查证据及版本，文件变更时提示重新审查</title>
+<defs>
+  <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path fill="#6a769a" d="M0 0L10 5 0 10Z"/></marker>
+  <style>
+    text {font:600 20px "Microsoft YaHei","PingFang SC",sans-serif;text-anchor:middle;fill:#233358}
+    .detail {font-size:16px;font-weight:400;fill:#445371}
+    .violet {fill:#ede7ff;stroke:#c7b7f5}
+    .blue {fill:#e2f1ff;stroke:#aecfee}
+    .sand {fill:#fff1d8;stroke:#edcb94}
+  </style>
+</defs>
+<rect width="900" height="296" fill="#f8f9fe" rx="18"/>
+<g transform="translate(22 32)"><rect width="188" height="80" rx="13" class="blue"/><text x="94" y="33">审查输入</text><text class="detail" x="94" y="59">契约、测试记录、文件</text></g>
+<g transform="translate(252 32)"><rect width="176" height="80" rx="13" class="violet"/><text x="88" y="33">Python 检查器</text><text class="detail" x="88" y="59">核对编号与版本</text></g>
+<g transform="translate(470 32)"><rect width="180" height="80" rx="13" class="sand"/><text x="90" y="33">离线审查页</text><text class="detail" x="90" y="59">人工填写意见</text></g>
+<g transform="translate(692 32)"><rect width="186" height="80" rx="13" class="blue"/><text x="93" y="33">审查记录</text><text class="detail" x="93" y="59">结论与版本指纹</text></g>
+<g transform="translate(252 190)"><rect width="176" height="80" rx="13" class="sand"/><text x="88" y="33">待复审</text><text class="detail" x="88" y="59">版本变化或退回</text></g>
+<g transform="translate(470 190)"><rect width="180" height="80" rx="13" class="violet"/><text x="90" y="33">交接 Skill</text><text class="detail" x="90" y="59">定位改动与复测项</text></g>
+<g transform="translate(692 190)"><rect width="186" height="80" rx="13" class="blue"/><text x="93" y="33">更新审查输入</text><text class="detail" x="93" y="59">修订契约或补测</text></g>
+<path d="M211 72H249" fill="none" stroke="#6a769a" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M429 72H467" fill="none" stroke="#6a769a" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M651 72H689" fill="none" stroke="#6a769a" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M785 31V15H340V29" fill="none" stroke="#6a769a" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M340 113V187" fill="none" stroke="#6a769a" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M429 230H467" fill="none" stroke="#6a769a" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M651 230H689" fill="none" stroke="#6a769a" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M785 271V283H40V115" fill="none" stroke="#6a769a" stroke-width="2" marker-end="url(#tip)"/>
+<text x="105" y="150" class="detail">重新核验</text>
+<path d="M251 72H231V230H155" fill="none" stroke="#6a769a" stroke-width="2" marker-end="url(#tip)"/>
+<text x="180" y="213" class="detail">通过</text>
+<rect x="66" y="204" width="86" height="52" rx="12" class="blue"/>
+<text x="109" y="237">归档</text>
+</svg>

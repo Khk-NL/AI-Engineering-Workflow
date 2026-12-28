@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 252" width="900" height="252" role="img">
+<title>多 Agent 按同一需求基线实现与验证，主助手汇总证据供人工评审</title>
+<defs>
+  <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path fill="#6a769a" d="M0 0L10 5 0 10Z"/></marker>
+  <style>
+    text {font:600 20px "Microsoft YaHei","PingFang SC",sans-serif;text-anchor:middle;fill:#233358}
+    .detail {font-size:16px;font-weight:400;fill:#445371}
+    .violet {fill:#ede7ff;stroke:#c7b7f5}
+    .blue {fill:#e2f1ff;stroke:#aecfee}
+    .sand {fill:#fff1d8;stroke:#edcb94}
+  </style>
+</defs>
+<rect width="900" height="252" fill="#f8f9fe" rx="18"/>
+<g transform="translate(24 86)"><rect width="170" height="80" rx="13" class="violet"/><text x="85" y="33">开发 Skill</text><text class="detail" x="85" y="59">故事与验收标准</text></g>
+<g transform="translate(244 24)"><rect width="170" height="80" rx="13" class="blue"/><text x="85" y="33">实现 Agent</text><text class="detail" x="85" y="59">修改约定模块</text></g>
+<g transform="translate(244 148)"><rect width="170" height="80" rx="13" class="blue"/><text x="85" y="33">验证 Agent</text><text class="detail" x="85" y="59">独立复测反例</text></g>
+<g transform="translate(464 86)"><rect width="182" height="80" rx="13" class="violet"/><text x="91" y="33">主 Agent</text><text class="detail" x="91" y="59">核对差异与证据</text></g>
+<g transform="translate(697 86)"><rect width="178" height="80" rx="13" class="sand"/><text x="89" y="33">工程师评审</text><text class="detail" x="89" y="59">决定合并或退回</text></g>
+<path d="M195 126H219V64H241" fill="none" stroke="#6a769a" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M219 126V188H241" fill="none" stroke="#6a769a" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M415 64H439V126H461" fill="none" stroke="#6a769a" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M415 188H439V126" fill="none" stroke="#6a769a" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M647 126H694" fill="none" stroke="#6a769a" stroke-width="2" marker-end="url(#tip)"/>
+</svg>
